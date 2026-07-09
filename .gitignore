@@ -1,0 +1,13 @@
+# Ignore CMake build output
+build/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+
+# Visual Studio
+.vs/
+
+# Python virtualenv
+venv/
+env/
